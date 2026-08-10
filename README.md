@@ -1,2 +1,21 @@
-# anonymous-telegram-bot
-Anonymous Telegram bot for sending and receiving messages without revealing identity
+# 🤖 Shadow Anonymous Bot
+
+ربات تلگرام برای ارسال و دریافت پیام‌های ناشناس
+
+## ✨ امکانات
+- دریافت لینک ناشناس اختصاصی
+- ارسال پیام ناشناس
+- پاسخ به پیام‌ها (دوسویه)
+- بلاک و آنبلاک کاربران
+- پنل مدیریت و مالک
+- عضویت اجباری در کانال
+- آمار و broadcast
+
+## 🛠️ نصب
+1. کلون کردن ریپازیتوری
+2. نصب کتابخانه‌ها
+3. تنظیم `config.json`
+4. اجرا با `python3 bot.py`
+
+## 📱 ارتباط با من
+[تلگرام](https://t.me/DamonVannpire)
